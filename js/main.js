@@ -140,7 +140,7 @@
 
   /* ── Fake log entries ──────────────────────────────────── */
   const LOG_ENTRIES = [
-    { level: 'ok',   msg: 'pvecm: quorum OK — 6/6 nodes online' },
+    { level: 'ok',   msg: 'pvecm: quorum OK — 4/4 nodes online' },
     { level: 'info', msg: 'vzdump: vm/214 → pbs completed (incremental)' },
     { level: 'ok',   msg: 'qm migrate: vm/131 → pve-04 over vlan' },
     { level: 'ok',   msg: 'pct: ct/118 started on pve-02' },
@@ -151,7 +151,7 @@
     { level: 'info', msg: 'postfix: queue empty — 0 deferred' },
     { level: 'ok',   msg: 'bind9: zone reloaded, serial bumped' },
     { level: 'ok',   msg: 'cloudflare: dns record updated, proxied' },
-    { level: 'warn', msg: 'pve-05: /var/lib/vz at 78% — watch it' },
+    { level: 'warn', msg: 'pve-03: /var/lib/vz at 78% — watch it' },
     { level: 'info', msg: 'k8s: rollout finished — 0 restarts' },
     { level: 'ok',   msg: 'grafana: all dashboards reporting' },
     { level: 'info', msg: 'iptables: MASQUERADE on vmbr99 active' },
