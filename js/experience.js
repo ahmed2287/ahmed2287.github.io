@@ -187,6 +187,7 @@
       { group: 'Navigate', icon: '▸', label: 'Book a Meeting',      run: () => goto('#book') },
       { group: 'Navigate', icon: '▸', label: 'Services',            run: () => goto('#services') },
       { group: 'Navigate', icon: '▸', label: 'Architecture',        run: () => goto('#architecture') },
+      { group: 'Navigate', icon: '▸', label: 'Selected Work',      run: () => goto('#work') },
       { group: 'Navigate', icon: '▸', label: 'About',              run: () => nav('about.html') },
       { group: 'Navigate', icon: '▸', label: 'Contact',             run: () => goto('#contact') },
       { group: 'Solutions', icon: '▦', label: 'Virtualization & Private Cloud', run: () => nav('solution.html?id=virtualization') },

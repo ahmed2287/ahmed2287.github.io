@@ -88,6 +88,7 @@
       /* desktop links */
       '<div class="hidden md:flex items-center gap-7">' +
         '<a href="' + homeLink('#hero') + '" class="font-mono text-sm text-gray-400 hover:text-neon transition-colors tracking-wide" data-i18n="nav.home">Home</a>' +
+        '<a href="' + homeLink('#work') + '" class="font-mono text-sm text-gray-400 hover:text-neon transition-colors tracking-wide" data-i18n="nav.work">Work</a>' +
 
         '<a href="' + UPWORK + '" target="_blank" rel="noopener noreferrer" class="font-mono text-sm text-gray-400 hover:text-neon transition-colors tracking-wide" data-i18n="nav.upwork">Upwork</a>' +
 
@@ -131,6 +132,7 @@
     '<div id="mobile-menu" class="md:hidden border-t border-border-dim">' +
       '<div class="px-6 py-4 flex flex-col gap-1">' +
         '<a href="' + homeLink('#hero') + '" class="nav-m-link font-mono text-sm text-gray-300" data-i18n="nav.home">Home</a>' +
+        '<a href="' + homeLink('#work') + '" class="nav-m-link font-mono text-sm text-gray-300" data-i18n="nav.work">Work</a>' +
 
         '<a href="' + UPWORK + '" target="_blank" rel="noopener noreferrer" class="nav-m-link font-mono text-sm text-gray-300" data-i18n="nav.upwork">Upwork</a>' +
 

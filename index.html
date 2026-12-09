@@ -165,7 +165,7 @@
             </svg>
             <span data-i18n="hero.cta_cv">Download CV</span>
           </a>
-          <a href="solution.html?id=virtualization" class="btn-ghost font-mono text-sm px-6 py-3.5 tracking-wide inline-flex items-center gap-2">
+          <a href="#work" class="btn-ghost font-mono text-sm px-6 py-3.5 tracking-wide inline-flex items-center gap-2">
             <span data-i18n="hero.cta_projects">View Work</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
@@ -261,6 +261,145 @@
           <a href="https://www.linkedin.com/in/ahmed-hamdy-devops/" target="_blank" rel="noopener noreferrer" class="intro-link font-mono text-sm inline-flex items-center gap-2 px-2 py-3">LinkedIn &nearr;</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- SELECTED WORK — case studies -->
+<section id="work" class="work py-24 border-t border-border-dim">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="work-head reveal">
+      <div class="section-label mb-3" data-i18n="work.label">// SELECTED WORK</div>
+      <h2 class="font-grotesk text-white" data-i18n="work.headline">Real jobs, start to finish.</h2>
+      <p class="text-lg mt-5" data-i18n="work.lead">Three pieces of work I did myself: what was wrong, what I changed, and how it turned out.</p>
+    </div>
+    <div class="work-list">
+    <article class="case reveal">
+      <div class="case-copy">
+        <div class="case-tag font-mono" data-i18n="work.c1_tag">Network design · Croco-IT</div>
+        <h3 class="case-title font-grotesk" data-i18n="work.c1_title">Keeping backup and migration traffic off the public uplink</h3>
+        <div class="case-block">
+          <div class="case-k font-mono" data-i18n="work.problem">Problem</div>
+          <p data-i18n="work.c1_problem">Four Proxmox nodes, each with a public IP, running 130+ VMs and containers, 23 of them Magento stores. Live migrations and nightly backups move a lot of data, and on the public uplink they would compete with customer traffic.</p>
+        </div>
+        <div class="case-block">
+          <div class="case-k font-mono" data-i18n="work.did">What I did</div>
+          <ul class="case-list">
+              <li data-i18n="work.c1_d1">A public bridge (vmbr0) on every node, plus a NAT bridge (vmbr99) so guests reach the internet without needing a public IP each.</li>
+              <li data-i18n="work.c1_d2">A private vSwitch VLAN linking all four nodes and the Proxmox Backup Server, with the MTU set to 1400 to fit the vSwitch.</li>
+              <li data-i18n="work.c1_d3">Migration and backup jobs pointed at the VLAN addresses instead of the public ones.</li>
+          </ul>
+        </div>
+        <div class="case-block case-result">
+          <div class="case-k font-mono" data-i18n="work.result">Result</div>
+          <p data-i18n="work.c1_result">Zero migration or backup traffic on the public uplink. Backups and live migrations run without touching customer bandwidth.</p>
+        </div>
+        <a href="#architecture" class="case-link font-mono"><span data-i18n="work.c1_link">See the cluster diagram</span> <span class="case-arrow" aria-hidden="true">↓</span></a>
+      </div>
+      <div class="case-visual">
+        <div class="terminal case-term">
+          <div class="terminal-header">
+            <div class="flex gap-1.5"><div class="terminal-btn bg-red-500/70"></div><div class="terminal-btn bg-amber-500/70"></div><div class="terminal-btn bg-neon/70"></div></div>
+            <span class="ml-3 font-mono text-xs text-gray-500">traffic paths · pve-01</span>
+          </div>
+          <div class="case-term-body">
+            <div class="cs-c"># before</div>
+            <div><span class="cs-w">qm migrate</span>  <span class="cs-m">via</span> vmbr0  <span class="cs-r">public uplink</span></div>
+            <div><span class="cs-w">vzdump → pbs</span> <span class="cs-m">via</span> vmbr0  <span class="cs-r">public uplink</span></div>
+            <div class="cs-gap"></div>
+            <div class="cs-c"># after</div>
+            <div><span class="cs-w">guests</span>      <span class="cs-m">via</span> vmbr99 <span class="cs-b">NAT</span></div>
+            <div><span class="cs-w">qm migrate</span>  <span class="cs-m">via</span> vlan   <span class="cs-g">private · mtu 1400</span></div>
+            <div><span class="cs-w">vzdump → pbs</span> <span class="cs-m">via</span> vlan   <span class="cs-g">private · mtu 1400</span></div>
+            <div class="cs-gap"></div>
+            <div><span class="cs-m">public uplink · migration/backup:</span> <span class="cs-g">0 B</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="case reveal">
+      <div class="case-copy">
+        <div class="case-tag font-mono" data-i18n="work.c2_tag">Upgrade · Croco-IT</div>
+        <h3 class="case-title font-grotesk" data-i18n="work.c2_title">Upgrading the company GitLab from 18.10 to 19.6</h3>
+        <div class="case-block">
+          <div class="case-k font-mono" data-i18n="work.problem">Problem</div>
+          <p data-i18n="work.c2_problem">The company's self-hosted GitLab EE, used by 46 people, was on 18.10. GitLab 19 needs PostgreSQL 17, and GitLab only supports upgrades through fixed version stops, so one big jump was not an option.</p>
+        </div>
+        <div class="case-block">
+          <div class="case-k font-mono" data-i18n="work.did">What I did</div>
+          <ul class="case-list">
+              <li data-i18n="work.c2_d1">Took a Proxmox snapshot of the VM, a full GitLab backup and a copy of /etc/gitlab before touching anything.</li>
+              <li data-i18n="work.c2_d2">Wrote an upgrade script that follows the required stops and waits for background migrations to finish before each next step, logging every stage.</li>
+              <li data-i18n="work.c2_d3">Ran it inside tmux, so a dropped SSH session could not break the upgrade halfway.</li>
+          </ul>
+        </div>
+        <div class="case-block case-result">
+          <div class="case-k font-mono" data-i18n="work.result">Result</div>
+          <p data-i18n="work.c2_result">18.10.1 to 19.6.2 through four stops in about 1 h 45 min, with PostgreSQL upgraded from 16 to 17 on the way, and a snapshot ready in case of a rollback.</p>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="terminal case-term">
+          <div class="terminal-header">
+            <div class="flex gap-1.5"><div class="terminal-btn bg-red-500/70"></div><div class="terminal-btn bg-amber-500/70"></div><div class="terminal-btn bg-neon/70"></div></div>
+            <span class="ml-3 font-mono text-xs text-gray-500">gitlab-upgrade.log</span>
+          </div>
+          <div class="case-term-body">
+            <div><span class="cs-p">$</span> <span class="cs-w">qm snapshot 215 pre-upgrade</span>  <span class="cs-g">ok</span></div>
+            <div><span class="cs-p">$</span> <span class="cs-w">gitlab-backup create</span>         <span class="cs-g">ok</span></div>
+            <div class="cs-gap"></div>
+            <div><span class="cs-m">stop 1</span>  18.10.1 → <span class="cs-w">18.11.15</span>  <span class="cs-b">pg 16 → 17</span></div>
+            <div><span class="cs-m">stop 2</span>  18.11.15 → <span class="cs-w">19.2.11</span>  <span class="cs-g">✓</span></div>
+            <div><span class="cs-m">stop 3</span>  19.2.11 → <span class="cs-w">19.5.9</span>   <span class="cs-g">✓</span></div>
+            <div><span class="cs-m">stop 4</span>  19.5.9 → <span class="cs-w">19.6.2</span>    <span class="cs-g">✓</span></div>
+            <div class="cs-gap"></div>
+            <div><span class="cs-m">background migrations:</span> <span class="cs-g">finished</span></div>
+            <div><span class="cs-m">total time:</span> <span class="cs-w">1h 45m</span>  <span class="cs-m">users:</span> <span class="cs-w">46</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="case reveal">
+      <div class="case-copy">
+        <div class="case-tag font-mono" data-i18n="work.c3_tag">Mail server · Client project</div>
+        <h3 class="case-title font-grotesk" data-i18n="work.c3_title">Moving a company's mail to its own server</h3>
+        <div class="case-block">
+          <div class="case-k font-mono" data-i18n="work.problem">Problem</div>
+          <p data-i18n="work.c3_problem">A small company's mailboxes were on a hosted plan that was about to expire. They wanted their own mail server, without losing old mail or missing new mail during the switch.</p>
+        </div>
+        <div class="case-block">
+          <div class="case-k font-mono" data-i18n="work.did">What I did</div>
+          <ul class="case-list">
+              <li data-i18n="work.c3_d1">Mailu in Docker on a VPS, with Nginx in front for webmail and a Let's Encrypt certificate that renews and reloads the mail server by itself.</li>
+              <li data-i18n="work.c3_d2">Reverse DNS, SPF, DKIM and DMARC set up, and the server IP checked against the main blacklists.</li>
+              <li data-i18n="work.c3_d3">Copied the old mailboxes with imapsync, switched the MX record, then ran a final sync so nothing sent during the switch was lost.</li>
+          </ul>
+        </div>
+        <div class="case-block case-result">
+          <div class="case-k font-mono" data-i18n="work.result">Result</div>
+          <p data-i18n="work.c3_result">1,147 messages moved with 0 errors. SPF, DKIM, DMARC and reverse DNS all pass.</p>
+        </div>
+      </div>
+      <div class="case-visual">
+        <div class="terminal case-term">
+          <div class="terminal-header">
+            <div class="flex gap-1.5"><div class="terminal-btn bg-red-500/70"></div><div class="terminal-btn bg-amber-500/70"></div><div class="terminal-btn bg-neon/70"></div></div>
+            <span class="ml-3 font-mono text-xs text-gray-500">mail checks · after the move</span>
+          </div>
+          <div class="case-term-body">
+            <div class="cs-row"><span class="cs-w">SPF</span><span class="cs-g">pass</span></div>
+            <div class="cs-row"><span class="cs-w">DKIM</span><span class="cs-g">pass</span></div>
+            <div class="cs-row"><span class="cs-w">DMARC</span><span class="cs-g">pass</span></div>
+            <div class="cs-row"><span class="cs-w">Reverse DNS</span><span class="cs-g">matches</span></div>
+            <div class="cs-row"><span class="cs-w">TLS (25/465/587/993)</span><span class="cs-g">valid</span></div>
+            <div class="cs-gap"></div>
+            <div><span class="cs-p">$</span> <span class="cs-w">imapsync</span> <span class="cs-m">old → new</span></div>
+            <div><span class="cs-m">messages transferred:</span> <span class="cs-w">1,147</span></div>
+            <div><span class="cs-m">errors:</span> <span class="cs-g">0</span></div>
+          </div>
+        </div>
+      </div>
+    </article>
     </div>
   </div>
 </section>
@@ -772,6 +911,7 @@
       </div>
       <div class="flex flex-wrap gap-6">
         <a href="https://www.upwork.com/freelancers/~0188070fea94817ba9" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-neon hover:opacity-70 transition-opacity" data-i18n="footer.nav_upwork">Upwork</a>
+        <a href="#work"        class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_work">Work</a>
         <a href="#services"    class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_services">Services</a>
         <a href="solution.html?id=virtualization" class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_solutions">Solutions</a>
         <a href="about.html" class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_about">About</a>
