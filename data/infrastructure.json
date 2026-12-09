@@ -67,9 +67,9 @@
       "headingAr": "تحتاج هذا الحل؟",
       "body": "Let's design a private cloud that scales with your business — reliable, fully owned, and built to last.",
       "bodyAr": "لنصمم سحابة خاصة تنمو مع أعمالك — موثوقة ومملوكة بالكامل ومبنية لتدوم.",
-      "primaryLabel": "Book a Meeting",
-      "primaryLabelAr": "احجز اجتماعًا",
-      "primaryUrl": "index.html#book"
+      "primaryLabel": "Get in touch",
+      "primaryLabelAr": "تواصل معي",
+      "primaryUrl": "index.html#contact"
     }
   },
 
@@ -140,9 +140,9 @@
       "headingAr": "تحتاج هذا الحل؟",
       "body": "Let's design an ERP foundation that scales with your business and the data behind it.",
       "bodyAr": "لنصمم أساس ERP ينمو مع أعمالك ومع البيانات خلفها.",
-      "primaryLabel": "Book a Meeting",
-      "primaryLabelAr": "احجز اجتماعًا",
-      "primaryUrl": "index.html#book"
+      "primaryLabel": "Get in touch",
+      "primaryLabelAr": "تواصل معي",
+      "primaryUrl": "index.html#contact"
     }
   },
 
@@ -214,9 +214,9 @@
       "headingAr": "تحتاج هذا الحل؟",
       "body": "Let's design a collaboration platform that scales with your team — private, secure, and fully yours.",
       "bodyAr": "لنصمم منصة تعاون تنمو مع فريقك — خاصة وآمنة وملكك بالكامل.",
-      "primaryLabel": "Book a Meeting",
-      "primaryLabelAr": "احجز اجتماعًا",
-      "primaryUrl": "index.html#book"
+      "primaryLabel": "Get in touch",
+      "primaryLabelAr": "تواصل معي",
+      "primaryUrl": "index.html#contact"
     }
   },
 
@@ -287,9 +287,9 @@
       "headingAr": "تحتاج هذا الحل؟",
       "body": "Let's design secure communication infrastructure that scales with your organization.",
       "bodyAr": "لنصمم بنية تواصل آمنة تنمو مع مؤسستك.",
-      "primaryLabel": "Book a Meeting",
-      "primaryLabelAr": "احجز اجتماعًا",
-      "primaryUrl": "index.html#book"
+      "primaryLabel": "Get in touch",
+      "primaryLabelAr": "تواصل معي",
+      "primaryUrl": "index.html#contact"
     }
   },
 
@@ -361,9 +361,9 @@
       "headingAr": "تحتاج هذا الحل؟",
       "body": "Let's design a delivery platform that scales with your engineering team.",
       "bodyAr": "لنصمم منصة تسليم تنمو مع فريقك الهندسي.",
-      "primaryLabel": "Book a Meeting",
-      "primaryLabelAr": "احجز اجتماعًا",
-      "primaryUrl": "index.html#book"
+      "primaryLabel": "Get in touch",
+      "primaryLabelAr": "تواصل معي",
+      "primaryUrl": "index.html#contact"
     }
   },
 
@@ -435,9 +435,9 @@
       "headingAr": "تحتاج هذا الحل؟",
       "body": "Let's design observability that scales with your infrastructure — and proves your uptime.",
       "bodyAr": "لنصمم رصدًا ينمو مع بنيتك التحتية — ويثبت زمن تشغيلك.",
-      "primaryLabel": "Book a Meeting",
-      "primaryLabelAr": "احجز اجتماعًا",
-      "primaryUrl": "index.html#book"
+      "primaryLabel": "Get in touch",
+      "primaryLabelAr": "تواصل معي",
+      "primaryUrl": "index.html#contact"
     }
   }
 }

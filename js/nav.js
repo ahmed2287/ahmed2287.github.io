@@ -100,7 +100,7 @@
         '</div>' +
 
         '<a href="about.html" class="font-mono text-sm text-gray-400 hover:text-neon transition-colors tracking-wide" data-i18n="nav.about">About</a>' +
-        '<a href="' + homeLink('#book') + '" class="font-mono text-sm btn-book-nav tracking-wide" data-i18n="nav.book">Book Meeting</a>' +
+        '<a href="' + homeLink('#contact') + '" class="font-mono text-sm btn-book-nav tracking-wide" data-i18n="nav.book">Contact me</a>' +
       '</div>' +
 
       /* desktop right cluster */
@@ -142,7 +142,7 @@
         '<div class="nav-m-sub" data-sub="solutions">' + mobileSub(INFRA, 'solution.html') + '</div>' +
 
         '<a href="about.html" class="nav-m-link font-mono text-sm text-gray-300" data-i18n="nav.about">About</a>' +
-        '<a href="' + homeLink('#book') + '" class="nav-m-link font-mono text-sm text-neon" data-i18n="nav.book">Book Meeting</a>' +
+        '<a href="' + homeLink('#contact') + '" class="nav-m-link font-mono text-sm text-neon" data-i18n="nav.book">Contact me</a>' +
 
         '<div class="flex items-center gap-3 pt-3 mt-2 border-t border-border-dim">' +
           '<button id="lang-switcher-mobile" class="btn-lang" aria-label="Switch language">AR</button>' +

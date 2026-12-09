@@ -42,7 +42,7 @@
     'tpl.screenshots': 'Screenshots', 'tpl.architecture': 'Architecture',
     'tpl.technologies': 'Technologies', 'tpl.scalability': 'Scalability',
     'tpl.deliverables': 'What I Deliver', 'tpl.use_cases': 'Typical Use Cases',
-    'tpl.architecture_overview': 'Architecture Overview', 'tpl.book_cta': 'Book a Meeting',
+    'tpl.architecture_overview': 'Architecture Overview', 'tpl.book_cta': 'Get in touch',
     'tpl.powered_by': 'Powered by',
     'tpl.security': 'Security', 'tpl.performance': 'Performance',
     'tpl.deployment': 'Deployment Flow', 'tpl.diagrams': 'Diagrams',
@@ -168,7 +168,7 @@
             '<h1 class="font-grotesk text-4xl md:text-5xl font-bold text-white leading-tight mt-5">' + esc(pick(h, 'title')) + '</h1>' +
             '<p class="hero-sub text-gray-400 mt-6 leading-relaxed">' + esc(pick(h, 'tagline')) + '</p>' +
             '<div class="flex flex-wrap gap-3 mt-9 reveal">' +
-              intAnchor('index.html#book', '<span data-i18n="tpl.book_cta">' + esc(L('tpl.book_cta')) + '</span>',
+              intAnchor('index.html#contact', '<span data-i18n="tpl.book_cta">' + esc(L('tpl.book_cta')) + '</span>',
                 'btn-cta btn-live text-sm px-7 py-3.5 tracking-wide inline-flex') +
             '</div>' +
           '</div>' + viz +
@@ -275,7 +275,7 @@
     var c = entry.cta || {};
     var heading = pick(c, 'heading');
     if (!heading) return '';
-    var url = c.primaryUrl || 'index.html#book';
+    var url = c.primaryUrl || 'index.html#contact';
     var external = /^https?:/.test(url);
     var label = esc(pick(c, 'primaryLabel') || L('tpl.cta'));
     var btns = external

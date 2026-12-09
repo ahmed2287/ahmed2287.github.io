@@ -142,10 +142,10 @@
   "cta": {
     "heading": "Let's build something that stays up",
     "headingAr": "لنبنِ شيئًا يبقى عاملًا",
-    "body": "Whether you need infrastructure designed, an app deployed, or a server rescued, book a meeting or hire me on Upwork.",
-    "bodyAr": "سواء محتاج تصميم بنية تحتية، أو نشر تطبيق، أو إنقاذ سيرفر، احجز اجتماع أو وظّفني على Upwork.",
-    "primaryLabel": "Book a Meeting →",
-    "primaryLabelAr": "احجز اجتماعًا →",
-    "primaryUrl": "index.html#book"
+    "body": "Whether you need infrastructure designed, an app deployed, or a server rescued, send me a message or hire me on Upwork.",
+    "bodyAr": "سواء محتاج تصميم بنية تحتية، أو نشر تطبيق، أو إنقاذ سيرفر، ابعتلي رسالة أو وظّفني على Upwork.",
+    "primaryLabel": "Get in touch →",
+    "primaryLabelAr": "تواصل معي →",
+    "primaryUrl": "index.html#contact"
   }
 }

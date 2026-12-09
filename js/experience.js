@@ -184,7 +184,6 @@
     /* Command registry — labels in English (power-user tool). */
     const COMMANDS = [
       { group: 'Navigate', icon: '▸', label: 'Home',                run: () => goto('#hero') },
-      { group: 'Navigate', icon: '▸', label: 'Book a Meeting',      run: () => goto('#book') },
       { group: 'Navigate', icon: '▸', label: 'Services',            run: () => goto('#services') },
       { group: 'Navigate', icon: '▸', label: 'Architecture',        run: () => goto('#architecture') },
       { group: 'Navigate', icon: '▸', label: 'Selected Work',      run: () => goto('#work') },
