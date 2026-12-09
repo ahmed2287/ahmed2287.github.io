@@ -1,5 +1,5 @@
 /* ============================================================
-   HamdyTech — animations.js
+   ahmed2287.github.io — animations.js
    Premium cinematic motion layer:
      • Lenis smooth scroll  • GSAP + ScrollTrigger reveals
      • Hero entrance timeline + tsParticles network

@@ -1,5 +1,5 @@
 /* ============================================================
-   HamdyTech — main.js
+   ahmed2287.github.io — main.js
    i18n, content loading, log streaming, metrics, animations
    ============================================================ */
 
@@ -152,10 +152,10 @@
     { level: 'ok',   msg: 'bind9: zone reloaded, serial bumped' },
     { level: 'ok',   msg: 'cloudflare: dns record updated, proxied' },
     { level: 'warn', msg: 'pve-03: /var/lib/vz at 78% — watch it' },
-    { level: 'info', msg: 'k8s: rollout finished — 0 restarts' },
+    { level: 'info', msg: 'docker compose: 6 services healthy' },
     { level: 'ok',   msg: 'grafana: all dashboards reporting' },
     { level: 'info', msg: 'iptables: MASQUERADE on vmbr99 active' },
-    { level: 'ok',   msg: 'vault: secrets engine unsealed' },
+    { level: 'ok',   msg: 'gitlab: nightly backup sent to pbs' },
   ];
 
   const LEVEL_CLASS  = { ok: 'text-neon', info: 'text-blue-400', warn: 'text-amber-400', err: 'text-red-400' };

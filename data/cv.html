@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ahmed Hamdy — CV</title>
+<!-- Source of data/cv.pdf. Rebuild with:
+     google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=data/cv.pdf data/cv.html -->
+<style>
+  @page { size: A4; margin: 13mm 14mm 12mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Ubuntu', 'DejaVu Sans', Arial, sans-serif; font-size: 9.6pt; line-height: 1.42; color: #1b1f24; }
+  a { color: inherit; text-decoration: none; }
+  h1 { font-size: 22pt; line-height: 1.1; letter-spacing: -.01em; }
+  .role { font-size: 11pt; font-weight: 500; color: #0e7a55; margin-top: 3pt; }
+  .contact { margin-top: 6pt; font-size: 8.9pt; color: #3d4550; }
+  .contact span + span::before { content: "·"; margin: 0 6pt; color: #9aa3ad; }
+  h2 { font-size: 9.4pt; letter-spacing: .09em; text-transform: uppercase; color: #0e7a55;
+       border-bottom: 1.2pt solid #d4dbe2; padding-bottom: 2pt; margin: 12pt 0 6pt; }
+  p { margin: 0; }
+  .skills { display: grid; grid-template-columns: 36mm 1fr; row-gap: 2.5pt; column-gap: 8pt; }
+  .skills b { font-weight: 600; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .job-head b { font-size: 10.4pt; }
+  .meta { color: #5b6570; font-size: 8.9pt; }
+  ul { margin: 4pt 0 0 13pt; }
+  li { margin-bottom: 2.6pt; padding-left: 1pt; }
+  li::marker { color: #0e7a55; }
+  .num { font-weight: 600; }
+  .two { display: flex; gap: 18pt; }
+  .two > div { flex: 1; }
+</style>
+</head>
+<body>
+
+<h1>Ahmed Hamdy</h1>
+<div class="role">DevOps &amp; Infrastructure Engineer · Proxmox · Docker · Linux</div>
+<div class="contact">
+  <span>Cairo, Egypt</span>
+  <span>+20 111 943 3658</span>
+  <span><a href="mailto:ahmedhamdy807@outlook.com">ahmedhamdy807@outlook.com</a></span>
+  <span><a href="https://ahmed2287.github.io/">ahmed2287.github.io</a></span>
+</div>
+<div class="contact">
+  <span><a href="https://www.linkedin.com/in/ahmed-hamdy-devops/">linkedin.com/in/ahmed-hamdy-devops</a></span>
+  <span><a href="https://github.com/ahmed2287">github.com/ahmed2287</a></span>
+  <span><a href="https://www.upwork.com/freelancers/~0188070fea94817ba9">Upwork profile</a></span>
+</div>
+
+<h2>Summary</h2>
+<p>DevOps &amp; Infrastructure Engineer with 3+ years running production Linux infrastructure. I run a
+<span class="num">4-node Proxmox VE cluster</span> with a Proxmox Backup Server and
+<span class="num">130+ VMs and containers</span>, including <span class="num">23 Magento stores</span>, plus the mail,
+DNS and GitLab servers the company depends on. Hands-on with Docker, Nginx, Ceph, Prometheus and Grafana; I host apps
+built with Node.js, Next.js, React, PHP, Laravel, Magento and Python, and self-hosted platforms such as GitLab,
+Nextcloud and ERPNext.</p>
+
+<h2>Experience</h2>
+<div class="job-head"><b>DevOps &amp; Infrastructure Engineer — Croco-IT</b><span class="meta">2023 – Present · Nasr City, Cairo</span></div>
+<ul>
+  <li>Run a <span class="num">4-node Proxmox VE cluster</span> and a Proxmox Backup Server hosting <span class="num">130+ VMs and LXC containers</span>, including <span class="num">23 Magento stores</span>.</li>
+  <li>Designed the cluster network: a public bridge per node, NAT for guests, and a private vSwitch VLAN that carries live migration and backups, so none of that traffic uses the public uplink.</li>
+  <li>Set up Ceph storage and scheduled backups to Proxmox Backup Server, with restores tested.</li>
+  <li>Run and upgrade the company's self-hosted GitLab EE server, and maintain the mail and DNS servers.</li>
+  <li>Deploy applications with Docker and Docker Compose behind Nginx reverse proxies with SSL/TLS and Cloudflare.</li>
+  <li>Built monitoring with Prometheus and Grafana, with alerting rules so problems are seen before users report them.</li>
+  <li>Deployed and maintain self-hosted Nextcloud and ERPNext for internal and client use.</li>
+  <li>Troubleshoot production incidents on client servers: Nginx, PHP-FPM, MySQL/MariaDB, Redis and RabbitMQ.</li>
+</ul>
+
+<h2>Selected work</h2>
+<ul>
+  <li><b>Self-hosted mail:</b> replaced hosted mailboxes with a Mailu mail server behind Nginx, with SPF, DKIM and DMARC set up.</li>
+  <li><b>App hosting:</b> deploy and host apps built with Node.js, Next.js, React, PHP, Laravel, Magento and Python, behind Nginx with SSL, with queue workers and CI that deploys on every push.</li>
+  <li><b>GitLab upgrades:</b> upgraded a self-hosted GitLab EE instance across major versions with VM snapshots before each step.</li>
+</ul>
+
+<h2>Skills</h2>
+<div class="skills">
+  <b>Virtualization</b><span>Proxmox VE (clusters, HA, live migration), KVM, LXC, Ceph, ZFS, Proxmox Backup Server</span>
+  <b>Linux</b><span>Ubuntu, Debian, systemd, Bash, hardening (SSH keys, firewall, fail2ban), troubleshooting</span>
+  <b>App hosting</b><span>Node.js, Next.js, React, PHP, Laravel, Magento and Python apps</span>
+  <b>Containers &amp; CI/CD</b><span>Docker, Docker Compose, GitLab CI, GitHub Actions</span>
+  <b>Web &amp; networking</b><span>Nginx, reverse proxy, SSL/TLS, Cloudflare, DNS, VLANs, NAT, Linux bridges</span>
+  <b>Mail</b><span>Postfix, Mailu, SPF, DKIM, DMARC, deliverability</span>
+  <b>Monitoring</b><span>Prometheus, Grafana, Loki, Alertmanager</span>
+  <b>Data &amp; services</b><span>MySQL, MariaDB, Redis, RabbitMQ</span>
+  <b>Platforms</b><span>GitLab EE, Nextcloud, ERPNext, Magento hosting</span>
+</div>
+
+<div class="two">
+  <div>
+    <h2>Education</h2>
+    <p><b>Menoufia University</b> — Bachelor of Commerce, English Section</p>
+    <p class="meta">2019 – 2023 · Grade: Good</p>
+  </div>
+  <div>
+    <h2>Languages</h2>
+    <p>Arabic — Native</p>
+    <p>English — Professional working proficiency</p>
+  </div>
+</div>
+
+</body>
+</html>

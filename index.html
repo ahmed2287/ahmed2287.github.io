@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ahmed Hamdy &mdash; DevOps Engineer | Infrastructure &amp; Cloud Automation</title>
   <meta name="description" content="Ahmed Hamdy, DevOps &amp; Infrastructure Engineer in Cairo. Runs a 4-node Proxmox VE cluster with 130+ VMs and containers, plus mail, DNS, Cloudflare and GitLab.">
-  <meta name="keywords" content="DevOps, Infrastructure, Proxmox VE, Proxmox Backup Server, Docker, Kubernetes, Nginx, Ceph, CI/CD, Linux, Networking, Ahmed Hamdy">
+  <meta name="keywords" content="DevOps, Infrastructure, Proxmox VE, Proxmox Backup Server, Docker, Docker Compose, Nginx, Ceph, CI/CD, Linux, Networking, Ahmed Hamdy">
   <meta name="author" content="Ahmed Hamdy">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#0e0e0e">
@@ -17,7 +17,7 @@
   <meta property="og:description" content="4 Proxmox nodes, 130+ VMs and containers, and the network that ties them together.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ahmed2287.github.io/">
-  <meta property="og:site_name" content="HamdyTech">
+  <meta property="og:site_name" content="Ahmed Hamdy">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_AR">
   <meta property="og:image" content="https://ahmed2287.github.io/assets/og.jpg?v=2">
@@ -52,8 +52,8 @@
     ],
     "knowsAbout": [
       "DevOps", "Infrastructure Engineering", "Proxmox VE", "Proxmox Backup Server",
-      "Linux", "Networking", "Docker", "Kubernetes", "Helm", "Ceph", "Nginx",
-      "Cloudflare", "GitLab CI", "Jenkins", "GitHub Actions", "Vault",
+      "Linux", "Networking", "Docker", "Docker Compose", "Ceph", "Nginx",
+      "Cloudflare", "GitLab CI", "GitHub Actions", "Prometheus", "Grafana",
       "Prometheus", "Grafana", "Mail servers", "DNS"
     ]
   }
@@ -91,8 +91,8 @@
 <!-- CINEMATIC LOADER -->
 <div class="loader" id="loader" role="status" aria-label="Loading">
   <div class="loader-mark">
-    <img src="/My-Logo.png" alt="HamdyTech">
-    <span>HamdyTech</span>
+    <img src="/My-Logo.png" alt="Ahmed Hamdy">
+    <span>Ahmed Hamdy</span>
   </div>
   <div class="loader-lines">
     <div class="loader-line">Initializing infrastructure</div>
@@ -371,7 +371,7 @@
             </div>
             <h3 class="font-grotesk font-bold text-2xl text-white mb-3" data-i18n="book.cta_headline">Ready to talk?</h3>
             <p class="font-mono text-sm text-gray-400 mb-8 max-w-xs leading-relaxed" data-i18n="book.cta_subtitle">
-              Send a message with what you are working on. I reply within a day.
+              Send a message with what you are working on. I usually reply within a few hours.
             </p>
             <a data-content="whatsapp-link" href="https://wa.me/201119433658" target="_blank" rel="noopener noreferrer"
                class="btn-schedule font-grotesk font-semibold text-base px-10 py-4 w-full max-w-xs inline-flex items-center justify-center gap-3 mb-3">
@@ -427,15 +427,15 @@
     <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-4" data-stagger>
       <div class="card p-6 reveal">
         <div class="flex items-start justify-between mb-5"><div class="w-10 h-10 bg-neon/10 border border-neon/30 flex items-center justify-center text-neon text-lg">&#x2B21;</div><span class="tag neon">MODULE-01</span></div>
-        <h3 class="font-grotesk font-semibold text-lg text-white mb-2" data-i18n="services.m01_title">Containerization &amp; Orchestration</h3>
-        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m01_desc">Docker + Docker Swarm / Kubernetes deployments. Multi-service architectures with health checks, rollback policies, and secret management.</p>
-        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">Docker</span><span class="tag">K8s</span><span class="tag">Swarm</span><span class="tag">Helm</span></div>
+        <h3 class="font-grotesk font-semibold text-lg text-white mb-2" data-i18n="services.m01_title">Containers &amp; Deployment</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m01_desc">Docker and Docker Compose deployments. Multi-service apps with health checks, auto-restart, and clean handling of settings and secrets.</p>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">Docker</span><span class="tag">Compose</span><span class="tag">Nginx</span></div>
       </div>
       <div class="card p-6 reveal">
         <div class="flex items-start justify-between mb-5"><div class="w-10 h-10 bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 text-lg">&#x26A1;</div><span class="tag blue">MODULE-02</span></div>
         <h3 class="font-grotesk font-semibold text-lg text-white mb-2" data-i18n="services.m02_title">CI/CD Pipeline Engineering</h3>
-        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m02_desc">GitLab CI, GitHub Actions, Jenkins. From commit to production in under 3 minutes. Blue-green deployments, canary releases, automated rollbacks.</p>
-        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">GitLab CI</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span></div>
+        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m02_desc">GitLab CI and GitHub Actions pipelines that build, test and ship on every push, with a rollback path when a deploy goes wrong.</p>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">GitLab CI</span><span class="tag">GitHub Actions</span></div>
       </div>
       <div class="card p-6 reveal">
         <div class="flex items-start justify-between mb-5"><div class="w-10 h-10 bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 text-lg">&#x25C8;</div><span class="tag" style="border-color:rgba(99,102,241,0.3);color:#818cf8;background:rgba(99,102,241,0.08)">MODULE-03</span></div>
@@ -452,157 +452,15 @@
       <div class="card p-6 reveal">
         <div class="flex items-start justify-between mb-5"><div class="w-10 h-10 bg-neon/10 border border-neon/30 flex items-center justify-center text-neon text-lg">&#x229E;</div><span class="tag neon">MODULE-05</span></div>
         <h3 class="font-grotesk font-semibold text-lg text-white mb-2" data-i18n="services.m05_title">Monitoring &amp; Observability</h3>
-        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m05_desc">Prometheus + Grafana dashboards, alerting rules, log aggregation with ELK or Loki, distributed tracing, and on-call escalation.</p>
+        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m05_desc">Prometheus + Grafana dashboards, alerting rules, and log search with Loki.</p>
         <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Alertmanager</span></div>
       </div>
       <div class="card p-6 reveal">
         <div class="flex items-start justify-between mb-5"><div class="w-10 h-10 bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 text-lg">&#x2261;</div><span class="tag blue">MODULE-06</span></div>
-        <h3 class="font-grotesk font-semibold text-lg text-white mb-2" data-i18n="services.m06_title">Infrastructure as Code</h3>
-        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m06_desc">Terraform for cloud provisioning, Ansible playbooks for configuration management. Full environment reproducibility from a single command.</p>
-        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">VLAN</span><span class="tag">Mail</span><span class="tag">DNS</span><span class="tag">GitLab</span><span class="tag">Vault</span></div>
+        <h3 class="font-grotesk font-semibold text-lg text-white mb-2" data-i18n="services.m06_title">Networking &amp; Core Services</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-5" data-i18n="services.m06_desc">Bridges, NAT and a private vSwitch VLAN that keeps migration and backup traffic off the public uplink. Plus the services everyone depends on: mail, DNS and GitLab.</p>
+        <div class="flex flex-wrap gap-1.5 pt-4 border-t border-border-dim"><span class="tag">VLAN</span><span class="tag">Mail</span><span class="tag">DNS</span><span class="tag">GitLab</span></div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROJECTS — FEATURED WORK -->
-<section id="projects" class="py-24 border-t border-border-dim">
-  <div class="max-w-7xl mx-auto px-6">
-    <div class="mb-16 reveal">
-      <div class="section-label mb-3" data-i18n="projects.label">// DEPLOYED SYSTEMS</div>
-      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
-        <h2 class="font-grotesk font-bold text-4xl xl:text-5xl text-white" data-i18n="projects.headline">Featured Project</h2>
-        <p class="text-gray-400 max-w-sm leading-relaxed" data-i18n="projects.subtitle">One system, built end to end and running in production &mdash; not a portfolio demo.</p>
-      </div>
-    </div>
-
-    <div class="project-feature reveal">
-
-      <!-- ── Main column ─────────────────────────────────── -->
-      <div class="pf-main">
-        <div class="pf-head">
-          <div class="pf-icon">&#x2261;</div>
-          <div class="flex items-center gap-2 flex-wrap">
-            <span class="tag neon">LOGFLOW</span>
-            <span class="tag blue" data-i18n="projects.lf_badge_oss">PRIVATE &middot; IN PROGRESS</span>
-            <span class="tag" data-i18n="projects.lf_badge_stack">PHP 8.3 &middot; NO DB</span>
-          </div>
-        </div>
-
-        <h3 class="font-grotesk font-bold text-3xl text-white mb-2" data-i18n="projects.lf_name">LogFlow</h3>
-        <p class="pf-tagline font-mono text-sm text-neon mb-5" data-i18n="projects.lf_tagline">Log management for servers that actually fill up.</p>
-        <p class="text-gray-400 leading-relaxed mb-8" data-i18n="projects.lf_desc">A self-hosted log dashboard for teams who need to read production logs without handing out SSH access &mdash; then reclaim the disk those logs ate. It deletes log <em>lines</em> older than a date you pick, from inside the files, instead of dropping whole files. Every action is attributed: who deleted what, when, and from which IP.</p>
-
-        <div class="pf-features">
-          <div class="pf-feat">
-            <span class="pf-feat-mark">01</span>
-            <div>
-              <div class="pf-feat-t" data-i18n="projects.lf_f1_t">Line-level cleanup by date</div>
-              <div class="pf-feat-d" data-i18n="projects.lf_f1_d">Pick a date, preview how many lines and megabytes it frees, confirm twice. Parses nginx, PHP, and syslog timestamp formats; undated continuation lines follow the entry above them.</div>
-            </div>
-          </div>
-          <div class="pf-feat">
-            <span class="pf-feat-mark">02</span>
-            <div>
-              <div class="pf-feat-t" data-i18n="projects.lf_f2_t">Reader that survives huge files</div>
-              <div class="pf-feat-d" data-i18n="projects.lf_f2_d">Tails the last N lines instead of loading the file, with ERROR / WARN / INFO colouring and search-term highlighting.</div>
-            </div>
-          </div>
-          <div class="pf-feat">
-            <span class="pf-feat-mark">03</span>
-            <div>
-              <div class="pf-feat-t" data-i18n="projects.lf_f3_t">Multi-GB scans as background jobs</div>
-              <div class="pf-feat-d" data-i18n="projects.lf_f3_d">Full-file analysis runs as a detached CLI worker &mdash; no request timeouts. Progress and results live in one JSON the page polls.</div>
-            </div>
-          </div>
-          <div class="pf-feat">
-            <span class="pf-feat-mark">04</span>
-            <div>
-              <div class="pf-feat-t" data-i18n="projects.lf_f4_t">Audit trail, not just logging</div>
-              <div class="pf-feat-d" data-i18n="projects.lf_f4_d">Login, view, download, delete, cleanup, and settings changes are all recorded with user and IP. Admins see everyone; viewers see only themselves.</div>
-            </div>
-          </div>
-          <div class="pf-feat">
-            <span class="pf-feat-mark">05</span>
-            <div>
-              <div class="pf-feat-t" data-i18n="projects.lf_f5_t">Alerts and a real API</div>
-              <div class="pf-feat-d" data-i18n="projects.lf_f5_d">SMTP alerts spoken over raw sockets with TLS, outbound webhooks, and a token-authenticated REST API for status, files, reads, and audit.</div>
-            </div>
-          </div>
-          <div class="pf-feat">
-            <span class="pf-feat-mark">06</span>
-            <div>
-              <div class="pf-feat-t" data-i18n="projects.lf_f6_t">Multi-path and bilingual</div>
-              <div class="pf-feat-d" data-i18n="projects.lf_f6_d">Several named log directories as tabs, roles split into admin and viewer, bcrypt passwords, CSRF-guarded forms, and a full Arabic / English UI with RTL.</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="pf-stack">
-          <span class="tag">PHP 8.3</span><span class="tag">Nginx</span><span class="tag">php-fpm</span>
-          <span class="tag">Vanilla JS</span><span class="tag">CLI Workers</span><span class="tag">SMTP</span>
-          <span class="tag">REST API</span><span class="tag">Flat-file storage</span>
-        </div>
-
-        <div class="pf-cta">
-          <span class="pf-private font-mono text-xs inline-flex items-center gap-2">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-            <span data-i18n="projects.lf_cta_src">Private for now &middot; the source opens once it&rsquo;s ready</span>
-          </span>
-        </div>
-      </div>
-
-      <!-- ── Aside: product preview ──────────────────────── -->
-      <div class="pf-aside">
-        <div class="terminal pf-term">
-          <div class="terminal-header flex items-center justify-between px-4 py-3">
-            <div class="flex items-center gap-6">
-              <div class="flex gap-1.5">
-                <div class="terminal-btn bg-red-500/70"></div>
-                <div class="terminal-btn bg-amber-500/70"></div>
-                <div class="terminal-btn bg-neon/70"></div>
-              </div>
-              <span class="font-mono text-xs text-gray-500">logflow &mdash; nginx.error.log</span>
-            </div>
-            <span class="font-mono text-xs text-neon/60 hidden sm:block">&bull; TAIL</span>
-          </div>
-
-          <div class="terminal-body pf-term-body">
-            <div class="pf-line"><span class="pf-ts">09:14:02</span><span class="pf-lvl err">ERROR</span><span class="pf-msg">upstream timed out (110) while reading response header</span></div>
-            <div class="pf-line"><span class="pf-ts">09:14:02</span><span class="pf-lvl warn">WARN</span><span class="pf-msg">worker_connections are not enough</span></div>
-            <div class="pf-line"><span class="pf-ts">09:13:58</span><span class="pf-lvl info">INFO</span><span class="pf-msg">reload complete &mdash; 4 workers respawned</span></div>
-            <div class="pf-line"><span class="pf-ts">09:13:41</span><span class="pf-lvl err">ERROR</span><span class="pf-msg">SSL_do_handshake() failed while SSL handshaking</span></div>
-            <div class="pf-line"><span class="pf-ts">09:12:19</span><span class="pf-lvl info">INFO</span><span class="pf-msg">signal process started</span></div>
-            <div class="pf-line"><span class="pf-ts">09:11:44</span><span class="pf-lvl warn">WARN</span><span class="pf-msg">client intended to send too large body: 21M</span></div>
-            <div class="pf-line"><span class="pf-ts">09:10:07</span><span class="pf-lvl err">ERROR</span><span class="pf-msg">connect() failed (111: Connection refused) upstream</span></div>
-            <div class="pf-line"><span class="pf-ts">09:09:52</span><span class="pf-lvl info">INFO</span><span class="pf-msg">using inherited sockets from &quot;6;7;&quot;</span></div>
-            <div class="pf-line"><span class="pf-ts">09:08:30</span><span class="pf-lvl warn">WARN</span><span class="pf-msg">could not build optimal types_hash</span></div>
-            <div class="pf-line"><span class="pf-ts">09:07:15</span><span class="pf-lvl info">INFO</span><span class="pf-msg">start worker process 40218</span></div>
-            <div class="pf-sep"></div>
-            <div class="pf-line"><span class="pf-prompt">$</span><span class="pf-cmd">cleanup --before 2026-06-01 --dry-run</span></div>
-            <div class="pf-line"><span class="pf-out">1,284,905 lines &middot; 412 MB to free</span></div>
-            <div class="pf-line"><span class="pf-out ok">&#x2713; recorded in audit trail &mdash; hamdy@10.0.0.4</span></div>
-          </div>
-
-          <div class="pf-stats">
-            <div class="pf-stat">
-              <div class="pf-stat-v">PER-LINE</div>
-              <div class="pf-stat-l" data-i18n="projects.lf_stat1">cleanup granularity</div>
-            </div>
-            <div class="pf-stat">
-              <div class="pf-stat-v">MULTI-GB</div>
-              <div class="pf-stat-l" data-i18n="projects.lf_stat2">streamed scans</div>
-            </div>
-            <div class="pf-stat">
-              <div class="pf-stat-v">AR / EN</div>
-              <div class="pf-stat-l" data-i18n="projects.lf_stat3">RTL-ready UI</div>
-            </div>
-          </div>
-        </div>
-
-        <p class="pf-note font-mono text-xs text-gray-600 mt-4" data-i18n="projects.lf_note">Running in production on a client&rsquo;s pharmacy-chain infrastructure since 2026.</p>
-      </div>
-
     </div>
   </div>
 </section>
@@ -846,7 +704,7 @@
         </div>
         <div class="min-w-0">
           <div class="font-mono text-xs text-gray-500 mb-0.5" data-i18n="contact.phone_label">Phone / WhatsApp</div>
-          <div class="font-mono text-xs text-white" data-content="phone">01119433658</div>
+          <div class="font-mono text-xs text-white" data-content="phone">+20 111 943 3658</div>
         </div>
       </a>
       <a data-content="linkedin-link" href="https://www.linkedin.com/in/ahmed-hamdy-devops/" target="_blank" rel="noopener noreferrer" class="contact-card contact-card-li group">
@@ -885,6 +743,10 @@
          class="btn-ghost font-mono text-sm px-8 py-4 inline-flex items-center justify-center gap-2">
         <span data-i18n="contact.cta_linkedin">LinkedIn</span>
       </a>
+      <a data-content="upwork-link" href="https://www.upwork.com/freelancers/~0188070fea94817ba9" target="_blank" rel="noopener noreferrer"
+         class="btn-ghost font-mono text-sm px-8 py-4 inline-flex items-center justify-center gap-2">
+        <span data-i18n="contact.cta_upwork">Hire me on Upwork</span>
+      </a>
     </div>
 
     <!-- Copy row -->
@@ -902,14 +764,14 @@
   <div class="max-w-7xl mx-auto px-6">
     <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
       <div class="flex items-center gap-3">
-        <img src="/My-Logo.png" alt="HamdyTech" class="h-8 w-auto object-contain logo-img opacity-80 hover:opacity-100 transition-opacity">
+        <img src="/My-Logo.png" alt="Ahmed Hamdy" class="h-8 w-auto object-contain logo-img opacity-80 hover:opacity-100 transition-opacity">
         <div>
           <div class="font-grotesk font-bold text-sm text-white">Ahmed Hamdy</div>
-          <div class="font-mono text-xs text-gray-600" data-i18n="footer.tagline">DevOps &amp; Cloud Automation</div>
+          <div class="font-mono text-xs text-gray-600" data-i18n="footer.tagline">DevOps &amp; Infrastructure Engineer</div>
         </div>
       </div>
       <div class="flex flex-wrap gap-6">
-        <a href="#projects" class="font-mono text-xs text-neon hover:opacity-70 transition-opacity" data-i18n="footer.nav_logflow">LogFlow</a>
+        <a href="https://www.upwork.com/freelancers/~0188070fea94817ba9" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-neon hover:opacity-70 transition-opacity" data-i18n="footer.nav_upwork">Upwork</a>
         <a href="#services"    class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_services">Services</a>
         <a href="solution.html?id=virtualization" class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_solutions">Solutions</a>
         <a href="about.html" class="font-mono text-xs text-gray-500 hover:text-neon transition-colors" data-i18n="footer.nav_about">About</a>

@@ -1,5 +1,5 @@
 /* ============================================================
-   HamdyTech — experience.js
+   ahmed2287.github.io — experience.js
    Premium UI experience layer (independent of the scroll-motion
    layer in animations.js):
      • Cinematic loading screen
@@ -187,11 +187,8 @@
       { group: 'Navigate', icon: '▸', label: 'Book a Meeting',      run: () => goto('#book') },
       { group: 'Navigate', icon: '▸', label: 'Services',            run: () => goto('#services') },
       { group: 'Navigate', icon: '▸', label: 'Architecture',        run: () => goto('#architecture') },
-      { group: 'Navigate', icon: '▸', label: 'Projects',            run: () => goto('#projects') },
       { group: 'Navigate', icon: '▸', label: 'About',              run: () => nav('about.html') },
       { group: 'Navigate', icon: '▸', label: 'Contact',             run: () => goto('#contact') },
-      { group: 'Projects', icon: '≡', label: 'LogFlow',                     meta: 'featured', run: () => goto('#projects') },
-      { group: 'Projects', icon: '≡', label: 'LogFlow — source',            meta: 'github ↗', run: () => ext('https://github.com/ahmed2287/logflow') },
       { group: 'Solutions', icon: '▦', label: 'Virtualization & Private Cloud', run: () => nav('solution.html?id=virtualization') },
       { group: 'Solutions', icon: '■', label: 'ERP & Business Systems',        run: () => nav('solution.html?id=erp') },
       { group: 'Solutions', icon: '▤', label: 'File & Collaboration',          run: () => nav('solution.html?id=file-collaboration') },
@@ -203,6 +200,7 @@
       { group: 'Actions', icon: '◆',  label: 'WhatsApp',       meta: 'chat',     run: () => openLink('[data-content="whatsapp-link"]') },
       { group: 'Actions', icon: 'in', label: 'LinkedIn',       meta: 'profile',  run: () => openLink('[data-content="linkedin-link"]') },
       { group: 'Actions', icon: '⌥',  label: 'GitHub Profile', meta: 'profile',  run: () => openLink('[data-content="github-link"]') },
+      { group: 'Actions', icon: 'U',  label: 'Hire me on Upwork', meta: 'upwork ↗', run: () => ext('https://www.upwork.com/freelancers/~0188070fea94817ba9') },
       { group: 'Actions', icon: '⇄',  label: 'Switch Language', meta: 'EN / AR', run: () => { const s = document.getElementById('lang-switcher'); if (s) s.click(); close(); } }
     ];
 

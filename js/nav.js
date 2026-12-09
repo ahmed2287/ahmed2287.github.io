@@ -1,5 +1,5 @@
 /* ============================================================
-   HamdyTech — nav.js
+   ahmed2287.github.io — nav.js
    Shared premium navbar: Projects/Infrastructure dropdowns,
    theme toggle, language switch, mobile accordion menu.
    Injected synchronously into <div id="site-nav"> so that
@@ -27,9 +27,7 @@
   /* One featured project, presented in full on the home page. The entry
      scrolls to #projects rather than jumping straight to GitHub — the
      section itself carries the source link. */
-  var PROJECTS = [
-    { hash: '#projects', icon: '\u2261', k: 'nav.proj_logflow', t: 'LogFlow', d: 'nav.proj_logflow_d', dt: 'Self-hosted log management' }
-  ];
+  var UPWORK = 'https://www.upwork.com/freelancers/~0188070fea94817ba9';
   var INFRA = [
     { id: 'virtualization',          icon: '▦', k: 'nav.sol_virtualization', t: 'Virtualization & Private Cloud', d: 'nav.sol_virtualization_d', dt: 'Proxmox VE clusters' },
     { id: 'erp',                     icon: '■', k: 'nav.sol_erp',            t: 'ERP & Business Systems',         d: 'nav.sol_erp_d',            dt: 'ERPNext deployments' },
@@ -84,19 +82,14 @@
     '<div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">' +
 
       '<a href="' + homeLink('#hero') + '" class="flex items-center gap-3 group">' +
-        '<img src="/My-Logo.png" alt="HamdyTech Logo" class="h-9 w-auto object-contain logo-img">' +
+        '<img src="/My-Logo.png" alt="Ahmed Hamdy" class="h-9 w-auto object-contain logo-img">' +
       '</a>' +
 
       /* desktop links */
       '<div class="hidden md:flex items-center gap-7">' +
         '<a href="' + homeLink('#hero') + '" class="font-mono text-sm text-gray-400 hover:text-neon transition-colors tracking-wide" data-i18n="nav.home">Home</a>' +
 
-        '<div class="nav-dd" data-dd="projects">' +
-          '<button class="nav-dd-trigger font-mono text-sm text-gray-400 tracking-wide" aria-haspopup="true" aria-expanded="false">' +
-            '<span data-i18n="nav.projects">Projects</span>' + chevron +
-          '</button>' +
-          '<div class="nav-dd-panel" role="menu">' + ddItems(PROJECTS, '') + '</div>' +
-        '</div>' +
+        '<a href="' + UPWORK + '" target="_blank" rel="noopener noreferrer" class="font-mono text-sm text-gray-400 hover:text-neon transition-colors tracking-wide" data-i18n="nav.upwork">Upwork</a>' +
 
         '<div class="nav-dd" data-dd="solutions">' +
           '<button class="nav-dd-trigger font-mono text-sm text-gray-400 tracking-wide" aria-haspopup="true" aria-expanded="false">' +
@@ -139,10 +132,7 @@
       '<div class="px-6 py-4 flex flex-col gap-1">' +
         '<a href="' + homeLink('#hero') + '" class="nav-m-link font-mono text-sm text-gray-300" data-i18n="nav.home">Home</a>' +
 
-        '<button class="nav-m-acc font-mono text-sm text-gray-300" data-acc="projects">' +
-          '<span data-i18n="nav.projects">Projects</span>' + chevron +
-        '</button>' +
-        '<div class="nav-m-sub" data-sub="projects">' + mobileSub(PROJECTS, '') + '</div>' +
+        '<a href="' + UPWORK + '" target="_blank" rel="noopener noreferrer" class="nav-m-link font-mono text-sm text-gray-300" data-i18n="nav.upwork">Upwork</a>' +
 
         '<button class="nav-m-acc font-mono text-sm text-gray-300" data-acc="solutions">' +
           '<span data-i18n="nav.solutions">Solutions</span>' + chevron +

@@ -2,46 +2,46 @@
   "hero": {
     "eyebrow": "About Ahmed Hamdy",
     "eyebrowAr": "عن أحمد حمدي",
-    "title": "The architect behind the HamdyTech ecosystem",
-    "titleAr": "المهندس وراء منظومة HamdyTech",
-    "tagline": "Linux system administrator and DevOps engineer. I build, deploy, and operate self-hosted platforms — and I run every one of them on infrastructure I designed.",
-    "taglineAr": "مدير أنظمة Linux ومهندس DevOps. أبني وأنشر وأشغّل منصات ذاتية الاستضافة — وأدير كل واحدة منها على بنية تحتية صممتها بنفسي.",
+    "title": "The engineer behind the cluster",
+    "titleAr": "المهندس اللي وراء الكلاستر",
+    "tagline": "DevOps & Infrastructure Engineer at Croco-IT in Cairo. I also take freelance work: Proxmox setups, Docker deployments, email deliverability and Linux server rescue.",
+    "taglineAr": "مهندس DevOps وبنية تحتية في Croco-IT بالقاهرة، وبشتغل كمان فريلانس: تركيب Proxmox، ونشر التطبيقات بـ Docker، وحل مشاكل وصول الإيميل، وإنقاذ سيرفرات Linux.",
     "photo": "/assets/ahmed.webp",
     "photoAlt": "Ahmed Hamdy",
     "photoAltAr": "أحمد حمدي"
   },
   "intro": {
-    "body": "I'm Ahmed Hamdy — an infrastructure engineer who turned a personal obsession with uptime into an ecosystem of products and platforms. HamdyTech isn't an agency or a reseller; it's a working portfolio of systems I architected, deployed, and keep running in production. From a monitoring platform and a VPS host to an AI agent and an HR system, everything you see here runs on clusters I built, behind a network edge I configured, monitored by dashboards I wired myself.",
-    "bodyAr": "أنا أحمد حمدي — مهندس بنية تحتية حوّل هوسًا شخصيًا بزمن التشغيل إلى منظومة من المنتجات والمنصات. HamdyTech ليست وكالة ولا موزّعًا؛ إنها معرض عملي لأنظمة صممتها ونشرتها وأبقيها تعمل في الإنتاج. من منصة مراقبة ومضيف خوادم افتراضية إلى وكيل ذكاء اصطناعي ونظام موارد بشرية، كل ما تراه هنا يعمل على عناقيد بنيتها، خلف حافة شبكة أعددتها، تراقبها لوحات ربطتها بنفسي."
+    "body": "I'm Ahmed Hamdy, a DevOps & Infrastructure Engineer at Croco-IT since 2023. I run the company's 4-node Proxmox VE cluster and its Proxmox Backup Server, with 130+ VMs and containers on top, 23 of them Magento stores. I designed the networks between the nodes, so live migration and backups move over a private VLAN instead of the public uplink, and I keep the mail, DNS and GitLab servers that everyone depends on healthy. Outside my day job I take freelance work on Upwork: setting up Proxmox, deploying apps with Docker, fixing email deliverability and rescuing Linux servers.",
+    "bodyAr": "أنا أحمد حمدي، مهندس DevOps وبنية تحتية في Croco-IT من 2023. بشغّل كلاستر Proxmox VE بتاع الشركة من 4 سيرفرات ومعاه Proxmox Backup Server، وعليهم أكتر من 130 جهاز افتراضي وحاوية، منهم 23 متجر Magento. صممت الشبكات بين السيرفرات بحيث الـ live migration والباك أب يمشوا على VLAN خاصة بدل الوصلة العامة، وبحافظ على سيرفرات الإيميل والـ DNS وGitLab اللي الكل معتمد عليها. وبرّه الشغل بشتغل فريلانس على Upwork: تركيب Proxmox، ونشر التطبيقات بـ Docker، وحل مشاكل وصول الإيميل، وإنقاذ سيرفرات Linux."
   },
   "expertise": [
     {
       "icon": "⌘",
       "title": "Linux System Administration",
       "titleAr": "إدارة أنظمة Linux",
-      "desc": "Years of hardening, tuning, and operating Linux servers — from kernel parameters and systemd units to networking, storage, and security at scale.",
-      "descAr": "سنوات من تحصين وضبط وتشغيل خوادم Linux — من معاملات النواة ووحدات systemd إلى الشبكات والتخزين والأمان على نطاق واسع."
+      "desc": "Hardening, tuning and operating Linux servers: systemd services, networking, storage, mail and security.",
+      "descAr": "تأمين وضبط وتشغيل سيرفرات Linux: خدمات systemd والشبكات والتخزين والإيميل والأمان."
     },
     {
       "icon": "↻",
       "title": "DevOps & Automation",
       "titleAr": "DevOps والأتمتة",
-      "desc": "CI/CD pipelines, infrastructure as code, and one-click deployments. If a task happens twice, I automate it the third time never happens by hand.",
-      "descAr": "خطوط CI/CD، والبنية التحتية ككود، والنشر بنقرة واحدة. إن تكررت مهمة مرتين، أتمتتها فلا تحدث الثالثة يدويًا أبدًا."
+      "desc": "CI/CD pipelines with GitLab CI and GitHub Actions, scripted deployments and Bash automation. If a task happens twice, I script it.",
+      "descAr": "خطوط CI/CD بـ GitLab CI وGitHub Actions، ونشر بسكريبتات، وأتمتة بـ Bash. لو مهمة اتكررت مرتين، بكتب لها سكريبت."
     },
     {
       "icon": "▦",
       "title": "Proxmox & Virtualization",
       "titleAr": "Proxmox والمحاكاة الافتراضية",
-      "desc": "Designing high-availability Proxmox clusters with Ceph storage and live migration — private clouds that survive node failure without dropping a workload.",
-      "descAr": "تصميم عناقيد Proxmox عالية التوافر بتخزين Ceph والترحيل الحي — سحب خاصة تصمد أمام فشل العقد دون إسقاط أي حمل."
+      "desc": "Proxmox VE clusters with Ceph storage, live migration over a private VLAN, and backups to Proxmox Backup Server.",
+      "descAr": "كلاسترات Proxmox VE بتخزين Ceph، وlive migration على VLAN خاصة، وباك أب على Proxmox Backup Server."
     },
     {
       "icon": "▤",
-      "title": "Docker & Containers",
-      "titleAr": "Docker والحاويات",
-      "desc": "Containerized application platforms with health checks, rolling updates, and instant rollback — reproducible from build to production.",
-      "descAr": "منصات تطبيقات محتواة بفحوص صحة وتحديثات متدرجة وتراجع فوري — قابلة لإعادة الإنتاج من البناء إلى الإنتاج."
+      "title": "Docker & App Hosting",
+      "titleAr": "Docker واستضافة التطبيقات",
+      "desc": "Hosting apps built with Node.js, Next.js, React, PHP, Laravel, Magento and Python, in Docker Compose or straight behind Nginx with SSL.",
+      "descAr": "استضافة تطبيقات مبنية بـ Node.js وNext.js وReact وPHP وLaravel وMagento وPython، في Docker Compose أو مباشرةً ورا Nginx مع SSL."
     },
     {
       "icon": "■",
@@ -67,29 +67,29 @@
       "period": "Foundations",
       "title": "Linux & Systems",
       "titleAr": "Linux والأنظمة",
-      "desc": "Started deep in Linux administration — servers, networking, and the command line as a daily habit.",
-      "descAr": "بدأت عميقًا في إدارة Linux — الخوادم والشبكات وسطر الأوامر كعادة يومية."
+      "desc": "Started with Linux administration: servers, networking, and the command line as a daily habit.",
+      "descAr": "بدأت بإدارة Linux: السيرفرات والشبكات وسطر الأوامر كعادة يومية."
     },
     {
-      "period": "Scale-up",
-      "title": "DevOps & Automation",
-      "titleAr": "DevOps والأتمتة",
-      "desc": "Moved from managing servers to automating them — pipelines, containers, and infrastructure as code.",
-      "descAr": "انتقلت من إدارة الخوادم إلى أتمتتها — خطوط الأنابيب والحاويات والبنية التحتية ككود."
-    },
-    {
-      "period": "Platforms",
-      "title": "Building Products",
-      "titleAr": "بناء المنتجات",
-      "desc": "Turned infrastructure expertise into shipping platforms — monitoring, hosting, automation, and more.",
-      "descAr": "حوّلت خبرة البنية التحتية إلى منصات تُطلق — مراقبة واستضافة وأتمتة وغيرها."
+      "period": "2023",
+      "title": "Croco-IT",
+      "titleAr": "Croco-IT",
+      "desc": "Joined Croco-IT as a DevOps & Infrastructure Engineer, running the servers the company and its clients depend on.",
+      "descAr": "انضميت لـ Croco-IT كمهندس DevOps وبنية تحتية، مسؤول عن السيرفرات اللي الشركة وعملاءها معتمدين عليها."
     },
     {
       "period": "Today",
-      "title": "The HamdyTech Ecosystem",
-      "titleAr": "منظومة HamdyTech",
-      "desc": "Operating a growing ecosystem of products, solutions, and consulting — all on infrastructure I own.",
-      "descAr": "أشغّل منظومة متنامية من المنتجات والحلول والاستشارات — كلها على بنية تحتية أملكها."
+      "title": "The cluster",
+      "titleAr": "الكلاستر",
+      "desc": "A 4-node Proxmox cluster plus a backup server, with 130+ VMs and containers, a private VLAN for migration and backups, and the mail, DNS and GitLab servers.",
+      "descAr": "كلاستر Proxmox من 4 سيرفرات وسيرفر باك أب، عليهم أكتر من 130 جهاز افتراضي وحاوية، وVLAN خاصة للـ migration والباك أب، وسيرفرات الإيميل والـ DNS وGitLab."
+    },
+    {
+      "period": "Freelance",
+      "title": "Upwork",
+      "titleAr": "Upwork",
+      "desc": "Taking freelance projects alongside my job: Proxmox, Docker deployments, email deliverability and Linux server rescue.",
+      "descAr": "بشتغل مشاريع فريلانس جنب شغلي: Proxmox، ونشر Docker، وحل مشاكل وصول الإيميل، وإنقاذ سيرفرات Linux."
     }
   ],
   "stack": [
@@ -134,7 +134,7 @@
       "roleAr": "تخزين موزع"
     },
     {
-      "name": "Bash & Python",
+      "name": "Bash",
       "role": "Automation",
       "roleAr": "الأتمتة"
     }
@@ -142,8 +142,8 @@
   "cta": {
     "heading": "Let's build something that stays up",
     "headingAr": "لنبنِ شيئًا يبقى عاملًا",
-    "body": "Whether you need infrastructure designed, a platform deployed, or a system rescued — book a meeting and let's talk.",
-    "bodyAr": "سواء احتجت تصميم بنية تحتية أو نشر منصة أو إنقاذ نظام — احجز اجتماعًا ولنتحدث.",
+    "body": "Whether you need infrastructure designed, an app deployed, or a server rescued, book a meeting or hire me on Upwork.",
+    "bodyAr": "سواء محتاج تصميم بنية تحتية، أو نشر تطبيق، أو إنقاذ سيرفر، احجز اجتماع أو وظّفني على Upwork.",
     "primaryLabel": "Book a Meeting →",
     "primaryLabelAr": "احجز اجتماعًا →",
     "primaryUrl": "index.html#book"

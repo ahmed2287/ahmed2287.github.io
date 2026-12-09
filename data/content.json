@@ -5,12 +5,13 @@
   "cv": "/data/cv.pdf",
   "contact": {
     "email": "ahmedhamdy807@outlook.com",
-    "phone": "01119433658",
+    "phone": "+20 111 943 3658",
     "whatsapp": "201119433658"
   },
   "social": {
     "github": "https://github.com/ahmed2287",
-    "linkedin": "https://www.linkedin.com/in/ahmed-hamdy-devops/"
+    "linkedin": "https://www.linkedin.com/in/ahmed-hamdy-devops/",
+    "upwork": "https://www.upwork.com/freelancers/~0188070fea94817ba9"
   },
   "stats": {
     "systemsDeployed": 47,

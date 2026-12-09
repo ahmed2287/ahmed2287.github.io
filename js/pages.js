@@ -1,5 +1,5 @@
 /* ============================================================
-   HamdyTech — pages.js
+   ahmed2287.github.io — pages.js
    Data-driven renderer for solution.html / about.html.
    Reads ?id=SLUG (solutions), loads the matching JSON, renders all
    sections into #page-root, and re-renders on language change.
@@ -132,7 +132,7 @@
           '<div class="flex items-center gap-3 mb-5 flex-wrap">' +
             '<span class="text-3xl" style="color:var(--neon)">' + esc(entry.icon || '') + '</span>' +
             '<span class="hero-eyebrow font-mono text-xs tracking-widest text-gray-400">' + esc(pick(h, 'eyebrow')) + '</span>' +
-            '<span class="tag neon">Founder &amp; Architect</span>' +
+            '<span class="tag neon">DevOps Engineer · Croco-IT</span>' +
           '</div>' +
           '<h1 class="font-grotesk text-4xl md:text-6xl font-bold text-white leading-tight max-w-4xl">' + esc(pick(h, 'title')) + '</h1>' +
           '<p class="hero-sub text-gray-400 mt-6 max-w-2xl leading-relaxed">' + esc(pick(h, 'tagline')) + '</p>' +
@@ -314,7 +314,7 @@
         '<div>' +
           '<div class="flex items-center gap-3 mb-5 flex-wrap">' +
             '<span class="hero-eyebrow font-mono text-xs tracking-widest text-gray-400">' + esc(pick(h, 'eyebrow')) + '</span>' +
-            '<span class="tag neon">Founder &amp; Architect</span>' +
+            '<span class="tag neon">DevOps Engineer · Croco-IT</span>' +
           '</div>' +
           '<h1 class="font-grotesk text-4xl md:text-6xl font-bold text-white leading-tight max-w-4xl">' + esc(pick(h, 'title')) + '</h1>' +
           '<p class="hero-sub text-gray-400 mt-6 max-w-2xl leading-relaxed">' + esc(pick(h, 'tagline')) + '</p>' +
@@ -398,7 +398,7 @@
       if (!STORE) { root.innerHTML = notFound(); afterRender(); lastLang = lang(); return; }
       root.innerHTML = aboutPage(STORE);
       var ta = pick(STORE.hero, 'title');
-      if (ta) document.title = ta + ' — HamdyTech';
+      if (ta) document.title = ta + ' — Ahmed Hamdy';
       afterRender();
       lastLang = lang();
       return;
@@ -409,7 +409,7 @@
     root.innerHTML = renderEntry(entry);
     // update document title from the localized hero title
     var t = pick(entry.hero, 'title');
-    if (t) document.title = t + ' — HamdyTech';
+    if (t) document.title = t + ' — Ahmed Hamdy';
     afterRender();
     lastLang = lang();
   }
