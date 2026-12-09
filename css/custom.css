@@ -1896,3 +1896,65 @@ a:hover .ext-ico { transform: translate(2px, -2px); opacity: 1; }
   .pf-stat + .pf-stat { border-left: 0; border-top: 1px solid #262626; }
   [dir="rtl"] .pf-stat + .pf-stat { border-right: 0; border-top: 1px solid #262626; }
 }
+
+/* ============================================================
+   LIGHT THEME — fixes for colors hardcoded for the dark canvas
+   (Tailwind palette, brand.css bands, topology, footer, logo)
+   ============================================================ */
+/* Tailwind accent text: the dark-mode tints are too pale on white */
+[data-theme="light"] .text-neon       { color: var(--neon) !important; }
+[data-theme="light"] .text-blue-300,
+[data-theme="light"] .text-blue-400   { color: #2563eb !important; }
+[data-theme="light"] .text-indigo-400 { color: #4f46e5 !important; }
+[data-theme="light"] .text-amber-400  { color: #b45309 !important; }
+[data-theme="light"] .hover\:text-neon:hover { color: var(--neon) !important; }
+
+/* Translucent dark surfaces from Tailwind (bg-surface/30 etc.) */
+[data-theme="light"] [class*="bg-surface/"],
+[data-theme="light"] [class*="bg-obsidian/"] { background-color: rgba(255,255,255,0.7) !important; }
+
+/* Body copy that brand.css pins to a light grey */
+[data-theme="light"] section p.text-lg,
+[data-theme="light"] section p.text-xl,
+[data-theme="light"] .hero-sub { color: var(--text-2); }
+[data-theme="light"] .hero-sub strong,
+[data-theme="light"] .principle h3,
+[data-theme="light"] .outcome-label,
+[data-theme="light"] .outcome:nth-child(2) .outcome-val { color: var(--text); }
+[data-theme="light"] .outcome:nth-child(3) .outcome-val { color: #2563eb; }
+
+/* Hairlines drawn in white */
+[data-theme="light"] section.border-t { border-top-color: var(--border); }
+[data-theme="light"] .principle,
+[data-theme="light"] .outcome { border-top-color: var(--border); border-inline-end-color: var(--border); }
+[data-theme="light"] .pf-private { border-color: var(--border-2); }
+
+/* Cluster topology + pipeline: light panel instead of a grey wash */
+[data-theme="light"] .topo,
+[data-theme="light"] .pipeline {
+  background: radial-gradient(120% 100% at 50% 0%, rgba(12,156,118,0.06), transparent 60%), var(--surface);
+  border-color: var(--border);
+}
+[data-theme="light"] .pipe-stage { border-inline-end-color: var(--border); }
+[data-theme="light"] .topo-node rect:not(.topo-guest) { fill: #ffffff; stroke: var(--border-2); }
+[data-theme="light"] .topo-node .topo-guest { fill: #2563eb; opacity: .55; }
+[data-theme="light"] .topo-node text { fill: var(--text); }
+[data-theme="light"] .topo-node .topo-sub { fill: var(--text-2); }
+[data-theme="light"] .topo-bus { fill: var(--text-2); }
+[data-theme="light"] .topo-node.live rect:not(.topo-guest) { stroke: rgba(12,156,118,0.6); }
+[data-theme="light"] .topo-edge { stroke: var(--border-2); }
+
+/* Floating search pill (Cmd-K) */
+[data-theme="light"] .cmdk-trigger { background: rgba(255,255,255,0.92); box-shadow: 0 6px 20px rgba(16,21,27,0.08); }
+[data-theme="light"] .cmdk { background: rgba(255,255,255,0.98); box-shadow: 0 30px 90px rgba(16,21,27,0.18), 0 0 0 1px var(--neon-dim); }
+[data-theme="light"] .cmdk-item.active,
+[data-theme="light"] .cmdk-item:hover { background: var(--neon-dim); color: var(--text); }
+
+/* Other headings pinned to white */
+[data-theme="light"] .loader-mark span,
+[data-theme="light"] .case-tl-title { color: var(--text); }
+
+/* Black-and-white logo: flip it so it is dark ink on the light page */
+[data-theme="light"] .logo-img,
+[data-theme="light"] .loader-mark img { filter: invert(1); }
+[data-theme="light"] .tag[style*="818cf8"] { color: #4f46e5 !important; }
